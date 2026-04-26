@@ -2,7 +2,7 @@
 
 # Resources ![Mr.Mime](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png)
 
-### Scripts
+### Scripts ![Porygon](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/137.png)
 - [`./script/populate_app_data.rb`](“./script/populate_app_data.rb")
 
 - [`./script/destroy_db_tables.rb`](“./script/destroy_db_tables.rb")
