@@ -1,2 +1,2 @@
-:atom: 
+📫: 
 hello@shenefelt.cc
