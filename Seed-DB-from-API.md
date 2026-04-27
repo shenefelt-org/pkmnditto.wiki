@@ -24,4 +24,5 @@ The purpose of these scripts is to seed the database with all data from the poke
     - ` app/models/type.rb `
 
 # Running the migration 
+
 ```bash rails runner script/populate_app_data.rb ```
